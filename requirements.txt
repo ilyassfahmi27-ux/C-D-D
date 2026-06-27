@@ -1,0 +1,16 @@
+requests==2.32.3
+python-dotenv==1.0.1
+
+# Pilote PostgreSQL (laisser si DB_ENGINE=postgresql)
+psycopg2-binary==2.9.9
+
+# Pilote MySQL (décommenter si DB_ENGINE=mysql)
+# mysql-connector-python==9.1.0
+
+# Pour le notebook d'analyse
+sqlalchemy==2.0.36
+pandas==2.2.3
+matplotlib==3.9.2
+seaborn==0.13.2
+folium==0.18.0
+jupyter==1.1.1
